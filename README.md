@@ -12,7 +12,7 @@ npm run dev
 ```
 
 ## Production build
-
+https://binay-uppen-sharma-portfolio.binayuppensharma.workers.dev
 ```bash
 npm run build
 ```
