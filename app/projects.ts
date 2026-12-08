@@ -178,11 +178,6 @@ export const projects: Project[] = [
       "Role-aware controls and multilingual interface resources.",
     ],
     note: "Presented under a neutral portfolio title. Customer branding, deployment details, user records, and conversation contents are omitted.",
-    repo: "https://github.com/Uppen-Sharma/Chatbot_dashboard",
-    evidence: {
-      label: "Analytics service",
-      url: "https://github.com/Uppen-Sharma/Chatbot_dashboard/blob/main/backend/src/services/dashboard.py",
-    },
   },
   {
     name: "Multi-Agent Reflection",
